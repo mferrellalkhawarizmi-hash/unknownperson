@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Koding Faizil, Daffah, Ferrell</title>
+
+    <style>
+        body {
+            font-family: unique;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* BACKGROUND VIDEO */
+        #bg-video {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        /* AUDIO */
+        audio {
+            display: none;
+        }
+
+        h1 {
+            color: #ffffff;
+            text-align: center;
+        }
+
+        p {
+            color: black;
+        }
+
+        /* CONTAINER SEMUA PROFIL */
+        .semua-profil {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+            gap: 20px;
+        }
+
+        /* FOTO + KOTAK */
+        .profil {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* KOTAK */
+        .kotak {
+            border: 2px solid white;
+            padding: 10px;
+            width: 300px;
+            background-color: rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            margin-top: 15px;
+            backdrop-filter: blur(4px);
+        }
+
+        /* WARNA TULISAN */
+        .kotak p,
+        .kotak h3,
+        .kotak ul,
+        .kotak li,
+        .kotak form,
+        .kotak a {
+            color: white;
+        }
+
+        .tengah {
+            text-align: center;
+            color: white;
+        }
+
+        img {
+            border-radius: 10px;
+        }
+
+        /* HEADER */
+        #header {
+            background: transparent;
+            padding: 10px;
+        }
+
+        /* KONTEN */
+        #utama {
+            background-color: rgba(0, 0, 0, 0.45);
+            padding: 15px;
+        }
+
+        /* FOOTER */
+        #footer {
+            background-color: rgba(211, 211, 211, 0.3);
+            text-align: center;
+            padding: 10px;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACKGROUND VIDEO -->
+    <video autoplay muted loop id="bg-video">
+        <source src="malam.mp4" type="video/mp4">
+    </video>
+
+    <!-- MUSIK AUTO PLAY -->
+    <audio id="musik" autoplay loop>
+        <source src="night.mp3" type="audio/mp3">
+    </audio>
+
+    <!-- HEADER -->
+    <div id="header">
+        <h1>Website Sederhana</h1>
+        <p class="tengah">TUGAS KODING</p>
+    </div>
+
+    <!-- KONTEN UTAMA -->
+    <div id="utama">
+
+        <h2 style="color:white;">PROFIL KAMI</h2>
+
+        <!-- SEMUA PROFIL -->
+        <div class="semua-profil">
+
+            <!-- PROFIL 1 -->
+            <div class="profil">
+                <img src="ferrel.jpeg" alt="Foto Profil" width="325">
+
+                <div class="kotak">
+                    <p>Nama: Muhammad Ferrell Al-khawarizmi</p>
+                    <p>Kelas: X-2</p>
+
+                    <h3>Hobi:</h3>
+                    <ul>
+                        <li>Membaca</li>
+                        <li>Badminton</li>
+                        <li>Tiduran</li>
+                    </ul>
+
+                    <p>
+                        Kunjungi
+                        <a href="https://www.instagram.com/ferrell.alkhawarizmi?igsh=aDBiNDg5OWtpMnA0">
+                            Instagram
+                        </a>
+                    </p>
+
+                    <h3>Kontak Saya</h3>
+
+                    <form>
+                        Nama:
+                        <input type="text"><br><br>
+
+                        Pesan: <br>
+                        <textarea></textarea><br><br>
+
+                        <button>Kirim</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- PROFIL 2 -->
+            <div class="profil">
+                <img src="faizill.JPG" alt="Foto Profil" width="325">
+
+                <div class="kotak">
+                    <p>Nama: Faizil Abrar</p>
+                    <p>Kelas: X-2</p>
+
+                    <h3>Hobi:</h3>
+                    <ul>
+                        <li>Menggambar</li>
+                        <li>Main Game</li>
+                        <li>Main Bola</li>
+                    </ul>
+
+                    <p>
+                        Kunjungi
+                        <a href="https://www.instagram.com/faizilabrar_?igsh=MW16aTc3NDU3bGZweQ==">
+                            Instagram
+                        </a>
+                    </p>
+
+                    <h3>Kontak Saya</h3>
+
+                    <form>
+                        Nama:
+                        <input type="text"><br><br>
+
+                        Pesan: <br>
+                        <textarea></textarea><br><br>
+
+                        <button>Kirim</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- PROFIL 3 -->
+            <div class="profil">
+                <img src="daffah.jpeg" alt="Foto Profil" width="325">
+
+                <div class="kotak">
+                    <p>Nama: Muhammad Daffah Aqillah</p>
+                    <p>Kelas: X-2</p>
+
+                    <h3>Hobi:</h3>
+                    <ul>
+                        <li>Bikin Robot</li>
+                        <li>Membaca</li>
+                        <li>Nonton Film</li>
+                    </ul>
+
+                    <p>
+                        Kunjungi
+                        <a href="https://www.instagram.com/_.daffah?igsh=eWF1dTl0dGFqMG83&utm_source=qr">
+                            Instagram
+                        </a>
+                    </p>
+
+                    <h3>Kontak Saya</h3>
+
+                    <form>
+                        Nama:
+                        <input type="text"><br><br>
+
+                        Pesan: <br>
+                        <textarea></textarea><br><br>
+
+                        <button>Kirim</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div id="footer">
+        <p style="color:white;">© 2026 TERIMA KASIH</p>
+    </div>
+
+    <!-- SCRIPT AUTOPLAY -->
+    <script>
+        window.addEventListener("load", function () {
+            const musik = document.getElementById("musik");
+            musik.play();
+        });
+
+        document.addEventListener("click", function () {
+            const musik = document.getElementById("musik");
+            musik.play();
+        });
+    </script>
+
+</body>
+</html>
